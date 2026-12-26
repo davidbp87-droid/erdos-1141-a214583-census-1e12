@@ -1,5 +1,8 @@
 # Erdős #1141 — exact census of A214583 to 10^12
 
+> **Correction / citation update (2026-12-26).** The 10^10 bound is already in OEIS and must be cited as such (submission vvmwce). Any wording below presenting the census as beyond the OEIS frontier by that factor, or as new ground relative to the 10^10 bound, is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Result (finite partial, not a new solution).** The integers n ≤ 10^12 such
 that n − k² is prime for every k ≥ 1 with k² < n and gcd(k, n) = 1 are
 exactly the 41 known terms of OEIS A214583, the largest being 1722. In
@@ -47,7 +50,7 @@ are in `census1e12_survivors.txt`.
 OEIS A214583 / A224075 / A224076: 41 terms, largest 1722; A224075 b-file is
 rows 1..41 only; Links checked. An unverified annotation in a GitHub
 formalisation repository claimed no terms below 10^10 (no method given);
-this census is 100× beyond that and fully documented. Web searches of
+the 10^10 bound is already in OEIS (cite it; see correction above) and this census is fully documented. Web searches of
 Zenodo/DataCite by problem number and of erdosproblemaday submissions
 located no census deposit or submission for #1141 (not a priority proof).
 December 2026 claims: finiteness/Lean formalisation as above; no explicit

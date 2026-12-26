@@ -1,5 +1,8 @@
 # Submission — Erdős #1141 (finite partial result)
 
+> **Correction / citation update (2026-12-26).** The 10^10 bound is already in OEIS and must be cited as such (submission vvmwce). Any wording below presenting the census as beyond the OEIS frontier by that factor, or as new ground relative to the 10^10 bound, is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Exact census of OEIS A214583 to 10^12: the integers n ≤ 10^12 such that
 n − k² is prime for every k ≥ 1 with k² < n and gcd(k, n) = 1 are exactly
 the 41 known terms, largest 1722; no term in (1722, 10^12]. Method:
