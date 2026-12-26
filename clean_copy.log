@@ -1,0 +1,7 @@
+X=1000000000000 Bmax=3539 worst(p,r)=(103, 37) N0=Bmax^2+127=12524648
+total_terms=41 survivors=1636 X=1000000000000 N0=12524648
+direct census to 2000000 agrees: 41 terms, largest 1722
+survivor witnesses checked: 1636
+negative controls PASS (1722 in, 1724/968 out, fake witness rejected)
+terms total 41 largest 1722
+VERIFY PASS
